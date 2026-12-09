@@ -194,6 +194,17 @@ Revoke access at any time at [Twitch → Settings → Connections](https://www.t
 
 ## Changelog
 
+### 2.2.1 — 2026-12-09 — Real raider detection, cleaner chat alerts & plagin fixes
+
+- **NEW — real raider detection (opt-in)** — plagComms can now tag the **exact** viewers who arrive with a raid, instead of guessing from who speaks first after one. Turn it on under **Settings ▸ Twitch ▸ Authentication** (**⚔ Enhanced raider detection**) and sign in once — it reads Twitch's own raider flags from your broadcaster session and marks each raider for real, then hides its window and keeps running in the background. (With it off, the existing first-message guess still works as before.)
+- **Cleaner first-message & raid alerts** — a first-time chatter or an incoming raider now gets a slim labelled band across the top of their message (**✦ FIRST MESSAGE**, or **⚔ RAIDED FROM &lt;channel&gt; · N VIEWERS**) instead of a heavy highlight on every part of the row. First messages read like a soft purple channel-point redemption; raids get a red band. Applies to the dock, pop-out, and OBS overlay.
+- **Channel-point redemptions tidied up** — a redemption now shows as one clean purple row with its message, instead of triple-highlighting the name and the text. The message text is kept on the dock and overlay so it's never lost. (Add-ons still receive both the redemption event and the chat message.)
+- **Plagins page polish** — each plagin's state is now a status dot in the margin beside its row — **pulsing green** while running, **red** when stopped — so the list lines up cleanly instead of the old drifting labels. The Plagins **Update** button is also fixed: it was silently failing to reinstall and restart the plagin.
+- **NEW — LIVE timer & "Watching" state on the dashboard** — the dashboard header and the Channel Stats pop-out now show a running **LIVE H:MM:SS** timer while you're broadcasting, and the TikTok/YouTube cards show a **"Watching @user"** state when they're set up and monitoring but you're not live yet.
+- **Fixed — gigantified emote with text on the horizontal overlay** — when a viewer gigantifies an emote and adds a message, the horizontal chat bar now shows the text alongside the big emote instead of dropping it (the vertical overlay, dock, and pop-out already did this).
+
+---
+
 ### 2.2.0 — 2026-11-20 — Redesigned Settings, plagin updates, global hotkeys
 
 - **Redesigned Settings** — the platform settings no longer hide in a sidebar tree. Open **Settings** and page between **General · Twitch · TikTok · YouTube · Kick · Debug** from a single row of tabs across the top, each with its platform logo. Everything's one click away instead of buried in a collapsible menu.

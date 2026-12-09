@@ -1,8 +1,23 @@
 {
-  "version": "2.2.0",
-  "release_date": "2026-11-20",
+  "version": "2.2.1",
+  "release_date": "2026-12-09",
   "download_url": "https://github.com/plagrizr/plagcomms/releases/latest",
   "changelog": [
+    {
+      "version": "2.2.1",
+      "date": "2026-12-09",
+      "github_tag": "v2.2.1",
+      "github_title": "plagComms v2.2.1 - Real raider detection, cleaner chat alerts & plagin fixes",
+      "asset_url": "https://github.com/plagrizr/plagcomms/releases/download/v2.2.1/plagComms-Setup-2.2.1.exe",
+      "notes": [
+        "NEW - real raider detection (opt-in). plagComms can now tag the exact viewers who arrive with a raid, instead of guessing from who speaks first after one. Turn it on under Settings > Twitch > Authentication ('⚔ Enhanced raider detection') and sign in once - it reads Twitch's own raider flags from your broadcaster session and marks each raider for real, then hides its window and keeps running in the background. (With it off, the existing first-message guess still works as before.)",
+        "Cleaner first-message & raid alerts - a first-time chatter or an incoming raider now gets a slim labelled band across the top of their message (✦ FIRST MESSAGE, or ⚔ RAIDED FROM <channel> · N VIEWERS) instead of a heavy highlight on every part of the row. First messages read like a soft purple channel-point redemption; raids get a red band. Applies to the dock, pop-out, and OBS overlay.",
+        "Channel-point redemptions tidied up - a redemption now shows as one clean purple row with its message, instead of triple-highlighting the name and the text. The message text is kept on the dock and overlay so it's never lost. (Add-ons still receive both the redemption event and the chat message.)",
+        "Plagins page polish - each plagin's state is now a status dot in the margin beside its row - pulsing green while running, red when stopped - so the list lines up cleanly instead of the old drifting labels. The Plagins 'Update' button is also fixed: it was silently failing to reinstall and restart the plagin.",
+        "NEW - LIVE timer & 'Watching' state on the dashboard. The dashboard header and the Channel Stats pop-out now show a running LIVE H:MM:SS timer while you're broadcasting, and the TikTok/YouTube cards show a 'Watching @user' state when they're set up and monitoring but you're not live yet.",
+        "Fixed - gigantified emote with text on the horizontal overlay. When a viewer gigantifies an emote and adds a message, the horizontal chat bar now shows the text alongside the big emote instead of dropping it (the vertical overlay, dock, and pop-out already did this)."
+      ]
+    },
     {
       "version": "2.2.0",
       "date": "2026-11-20",
